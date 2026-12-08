@@ -1,38 +1,31 @@
-# Hi there, I'm Umesh Dulara 👋
+# Yo, i'm Umesh 👋
 
-**Cloud & DevOps Engineer | Systems Thinker | Full-Stack Developer**
+i make servers do things and then break them on purpose to see why. also i take photos.
 
-I am a recent Computer Science graduate specializing in cloud infrastructure, automation, and machine learning. I approach software and infrastructure from a first-principles debugging perspective-valuing structural understanding and technical authenticity over black-box solutions. When I'm not configuring Linux environments or writing automation scripts, I'm capturing and editing visual content as a photographer. 
+<p align="center">
+  <img src="./terminal.svg" alt="terminal animation: whoami followed by sudo rm -rf with a kaboom" width="560">
+</p>
 
-### 🚀 What I'm Doing Right Now
-*   **Deep-Diving into DevOps:** Currently executing a rigorous, self-paced `DevOps-Journey`. I've completed Phase 1 (Linux System Administration & Advanced Shell Scripting) and am actively working through Phase 2 (Docker & Containerization).
-*   **Building:** Developing a real-time cricket scoreboard web app and OBS browser overlay using WebSockets and Docker. 
-*   **Seeking Opportunities:** Actively looking to transition into a full-time DevOps, Cloud Engineering, or ML role.
+## rn
 
----
+- 🐧 linux: beaten into submission
+- 🐳 docker: containers keep multiplying, send help
+- 🏏 building a live cricket scoreboard for OBS. yes, i'm that guy
+- 🤖 automating boring stuff with n8n (and selling it on Fiverr)
+- 💸 need a job. will deploy for food
 
-### 💻 Featured Projects
+## Stuff I made
 
-*   **[DevOps-Journey](https://github.com/Umesh-Dulara/DevOps-Journey)**  
-    A public ledger of my transition into DevOps. Includes custom bash scripts for system health checks (`health_check_v2.sh`), environment guarding, log rotation, cron jobs, and my ongoing progression through containerization.
-*   **Maize Lifecycle Management System**  
-    An agricultural tech platform featuring an AI-driven disease classifier (MobileNetV2 CNN) and a price forecaster (LSTM). Built with a FastAPI backend and a responsive web dashboard.
-*   **SkyRoute Travels & Tours**  
-    A production-ready MERN/Next.js web application deployed on Vercel, fully integrated with Cloudflare DNS mapping.
----
+- [**DevOps-Journey**](https://github.com/Umesh-Dulara/DevOps-Journey): my bash scripts and my mistakes, all public
+- **Maize thing**: AI that spots sick maize and guesses prices. better at predicting than me
+- **SkyRoute Travels**: travel site. it's live, i checked twice
 
-### 🛠️ Tech Stack & Tools
+## arsenal
 
-*   **Infrastructure & DevOps:** Linux (Ubuntu/Debian), Advanced Bash/Shell Scripting, Docker, Terraform
-*   **Backend & API:** Python, FastAPI, Node.js/Express, WebSockets
-*   **Machine Learning:** TensorFlow/Keras (MobileNetV2, LSTM), Pytest
-*   **Frontend:** React, Next.js, HTML5/CSS3
-*   **Environment & Workflows:** Git/GitHub Actions, GNOME Desktop customization, OBS Studio
+`Linux` `Bash` `Docker` `Terraform` `Python` `FastAPI` `Node` `React` `Next.js` `TensorFlow` `GitHub Actions` `n8n`
 
----
+## talk to me
 
-### 📫 Let's Connect
+- [LinkedIn](https://www.linkedin.com/in/umesh-dulara-sa23724648/) (yes i own a suit there too)
+- [Fiverr](https://www.fiverr.com/s/L3vLzz0): n8n automations. you click less, i get paid. everybody wins
 
-If you want to talk about cloud architecture, open-source infrastructure, or even cinematic photography aesthetics, feel free to reach out.
-
-*   **LinkedIn:** [https://www.linkedin.com/in/umesh-dulara-sa23724648/](#) *
