@@ -1,16 +1,11 @@
 # Yo, i'm Umesh 👋
 
-i make servers do things and then break them on purpose to see why. also i take photos.
+
 <p align="center">
   <img src="./animation_hq.svg" alt="animation: chrome figure against a starry black background" width="100%">
 </p>
 
-<p align="center">
-  <img src="./animation_vector.svg" alt="vector animation: chrome figure against a starry black background" width="100%">
-</p>
-<p align="center">
-  <img src="./terminal.svg" alt="terminal animation: whoami followed by sudo rm -rf with a kaboom" width="560">
-</p>
+I make servers do things and then break them on purpose to see why. also i take photos.
 
 ## rn
 
@@ -26,11 +21,11 @@ i make servers do things and then break them on purpose to see why. also i take 
 - **Maize thing**: AI that spots sick maize and guesses prices. better at predicting than me
 - **SkyRoute Travels**: travel site. it's live, i checked twice
 
-## arsenal
+## Arsenal
 
 `Linux` `Bash` `Docker` `Terraform` `Python` `FastAPI` `Node` `React` `Next.js` `TensorFlow` `GitHub Actions` `n8n`
 
-## talk to me
+## Talk to me
 
 - [LinkedIn](https://www.linkedin.com/in/umesh-dulara-sa23724648/) (yes i own a suit there too)
 - [Fiverr](https://www.fiverr.com/s/L3vLzz0): n8n automations. you click less, i get paid. everybody wins
