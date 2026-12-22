@@ -1,7 +1,13 @@
 # Yo, i'm Umesh 👋
 
 i make servers do things and then break them on purpose to see why. also i take photos.
+<p align="center">
+  <img src="./animation_hq.svg" alt="animation: chrome figure against a starry black background" width="560">
+</p>
 
+<p align="center">
+  <img src="./animation_vector.svg" alt="vector animation: chrome figure against a starry black background" width="560">
+</p>
 <p align="center">
   <img src="./terminal.svg" alt="terminal animation: whoami followed by sudo rm -rf with a kaboom" width="560">
 </p>
